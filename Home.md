@@ -1,1 +1,1 @@
-![画像の説明](https://github.com/amiba2018/taskapp/wiki/images/abstract.gif)
+![画像の説明](https://github.com/amiba2018/taskapp/wiki/images/amiba.png)
